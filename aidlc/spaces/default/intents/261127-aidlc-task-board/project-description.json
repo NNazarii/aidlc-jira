@@ -1,0 +1,1 @@
+"Build a web-based task tracker for teams working with the AWS AI-DLC framework. Existing trackers like Jira do not understand AI-DLC: its phases, stages, units of work and approval gates. I need a board that mirrors those concepts so a team can see where each piece of work stands in the lifecycle. Write all artifacts in English; speak to me in Ukrainian."
