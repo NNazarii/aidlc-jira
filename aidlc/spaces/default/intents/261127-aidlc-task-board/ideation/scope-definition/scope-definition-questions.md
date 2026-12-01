@@ -89,7 +89,11 @@ In Q3 you chose that each piece of work picks an AI-DLC plan (such as mvp or fea
 
 X. Other (please specify)
 
-[Answer]: A
+[Answer]: B
+
+Revised by the user after the first approval gate: plans move to a later version so the
+first version carries one fixed list of AI-DLC phases and stages. This supersedes the
+earlier answer A and narrows [Q3] for the first version.
 
 ## Consolidated Summary Confirmation
 

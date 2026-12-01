@@ -3504,3 +3504,464 @@
 **Questions Digest**: {"file":"aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md","entries":{"Q1":"886e07be091aad56","Q2":"8ef01c104057831e","Q3":"79539aeb1757a04a","Q4":"eb10d530b94ac4ab","Q5":"0d3642da5de6ee54","Q6":"d1637ce38e2ab66b","Q7":"36c6adb925dd6393","Consolidated Summary Confirmation":"afae546668e25e5a"}}
 
 ---
+
+## Subagent Completed
+**Timestamp**: 2026-12-01T10:55:37Z
+**Event**: SUBAGENT_COMPLETED
+**Agent Type**: unknown
+**Agent ID**: a3c490e242c059997
+**Message**: Approve
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-01T10:56:15Z
+**Event**: HUMAN_TURN
+**Session**: 24ce5869-487c-454e-bbd2-f2ed4485e9b9
+**Origin**: person
+**Source**: typed
+**Message Id**: 69e58f2e
+**Open Questions**: d0242671
+**Questions Digest**: {"file":"aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md","entries":{"Q1":"886e07be091aad56","Q2":"8ef01c104057831e","Q3":"79539aeb1757a04a","Q4":"eb10d530b94ac4ab","Q5":"0d3642da5de6ee54","Q6":"d1637ce38e2ab66b","Q7":"36c6adb925dd6393","Consolidated Summary Confirmation":"afae546668e25e5a"}}
+
+---
+
+## Subagent Completed
+**Timestamp**: 2026-12-01T10:56:44Z
+**Event**: SUBAGENT_COMPLETED
+**Agent Type**: unknown
+**Agent ID**: a03d8ff2dfd9ddb19
+**Message**: перенеси плани в наступну версію
+
+---
+
+## Session Compacted
+**Timestamp**: 2026-12-01T11:50:16Z
+**Event**: SESSION_COMPACTED
+**Current Stage**: scope-definition
+**State Validity**: valid
+
+---
+
+## Subagent Completed
+**Timestamp**: 2026-12-01T11:52:36Z
+**Event**: SUBAGENT_COMPLETED
+**Agent Type**: unknown
+**Agent ID**: aba5b678da927db93
+**Message**: <analysis>\nLet me work through this conversation chronologically.\n\n**Phase 1 — The assignment (pasted content)**\nThe user pasted a work assignment in English: build a native task tracking system ("Jir
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-01T14:00:32Z
+**Event**: HUMAN_TURN
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Origin**: person
+**Source**: typed
+**Message Id**: 8654cdf3
+**Open Questions**: fbb948b9, 29740630, d74dd033
+**Questions Digest**: {"file":"aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md","entries":{"Q1":"886e07be091aad56","Q2":"8ef01c104057831e","Q3":"79539aeb1757a04a","Q4":"eb10d530b94ac4ab","Q5":"0d3642da5de6ee54","Q6":"d1637ce38e2ab66b","Q7":"36c6adb925dd6393","Consolidated Summary Confirmation":"afae546668e25e5a"}}
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-01T14:00:50Z
+**Event**: HUMAN_TURN
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Origin**: person
+**Source**: picker
+**Picked**: ["Looks correct"]
+**Message Id**: 5f4b79fa
+**Open Questions**: fbb948b9, 29740630, d74dd033
+**Questions Digest**: {"file":"aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md","entries":{"Q1":"886e07be091aad56","Q2":"8ef01c104057831e","Q3":"79539aeb1757a04a","Q4":"eb10d530b94ac4ab","Q5":"0d3642da5de6ee54","Q6":"d1637ce38e2ab66b","Q7":"36c6adb925dd6393","Consolidated Summary Confirmation":"afae546668e25e5a"}}
+
+---
+
+## Question Replied
+**Timestamp**: 2026-12-01T14:00:51Z
+**Event**: QUESTION_REPLIED
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Question**: Чи усе виглядає правильно, перш ніж я створю артефакти?
+**Reply**: Looks correct
+**Options**: ["Looks correct","Request changes"]
+
+---
+
+## Question Shown
+**Timestamp**: 2026-12-01T14:00:55Z
+**Event**: QUESTION_SHOWN
+**Question Id**: d0242671
+**Question Type**: gate
+**Question Chat**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Question Shows**: sha256:1beebf6c9d8f4c9f4de5d1dc811ce786fcfe1ba1349aa641a7d57cdd813c3a6d
+**Stage**: scope-definition
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-01T14:03:14Z
+**Event**: HUMAN_TURN
+**Session**: 24ce5869-487c-454e-bbd2-f2ed4485e9b9
+**Origin**: person
+**Source**: typed
+**Message Id**: 11cc37a0
+**Open Questions**: d0242671
+**Questions Digest**: {"file":"aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md","entries":{"Q1":"886e07be091aad56","Q2":"8ef01c104057831e","Q3":"79539aeb1757a04a","Q4":"eb10d530b94ac4ab","Q5":"0d3642da5de6ee54","Q6":"d1637ce38e2ab66b","Q7":"36c6adb925dd6393","Consolidated Summary Confirmation":"afae546668e25e5a"}}
+
+---
+
+## Gate Rejected
+**Timestamp**: 2026-12-01T14:03:44Z
+**Event**: GATE_REJECTED
+**Stage**: scope-definition
+**Feedback**: [User did not answer this question — they sent a message instead. Treat that message as their response; do not re-ask.]\nМожливо треба зробити коміт\nМожливо шось і треба правити. А які є питання до мене? Де я можу подивитись результат роботи, тощо?\nдавай спершу застосуємо твої зміни, потів ревью потім зробимо апрув і після того вже коміт
+**Message Id**: 11cc37a0
+**Message Ids**: 20e59e24,13eaed08,69e58f2e,11cc37a0
+**Git Name**: Nazarii
+
+---
+
+## Stage Revising
+**Timestamp**: 2026-12-01T14:03:44Z
+**Event**: STAGE_REVISING
+**Stage**: scope-definition
+**Revision count**: 4
+**Feedback**: [User did not answer this question — they sent a message instead. Treat that message as their response; do not re-ask.]\nМожливо треба зробити коміт\nМожливо шось і треба правити. А які є питання до мене? Де я можу подивитись результат роботи, тощо?\nдавай спершу застосуємо твої зміни, потів ревью потім зробимо апрув і після того вже коміт
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-12-01T14:03:50Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+**Context**: ideation > scope-definition > scope-definition-questions.md
+**Summary Authorization Id**: 7e187e451b0530d1ba368458cfcbcbee14c6fb96a7e2ff6ae7b8fa5c0af2836c
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-12-01T14:04:05Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md
+**Context**: ideation > scope-definition > scope-document.md
+**Summary Authorization Id**: 7e187e451b0530d1ba368458cfcbcbee14c6fb96a7e2ff6ae7b8fa5c0af2836c
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-12-01T14:04:09Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md
+**Context**: ideation > scope-definition > scope-document.md
+**Summary Authorization Id**: 7e187e451b0530d1ba368458cfcbcbee14c6fb96a7e2ff6ae7b8fa5c0af2836c
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-12-01T14:04:15Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md
+**Context**: ideation > scope-definition > scope-document.md
+**Summary Authorization Id**: 7e187e451b0530d1ba368458cfcbcbee14c6fb96a7e2ff6ae7b8fa5c0af2836c
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-12-01T14:04:21Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md
+**Context**: ideation > scope-definition > scope-document.md
+**Summary Authorization Id**: 7e187e451b0530d1ba368458cfcbcbee14c6fb96a7e2ff6ae7b8fa5c0af2836c
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-12-01T14:04:41Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/intent-backlog.md
+**Context**: ideation > scope-definition > intent-backlog.md
+**Summary Authorization Id**: 7e187e451b0530d1ba368458cfcbcbee14c6fb96a7e2ff6ae7b8fa5c0af2836c
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-12-01T14:04:45Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/intent-backlog.md
+**Context**: ideation > scope-definition > intent-backlog.md
+**Summary Authorization Id**: 7e187e451b0530d1ba368458cfcbcbee14c6fb96a7e2ff6ae7b8fa5c0af2836c
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-12-01T14:04:52Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/memory.md
+**Context**: ideation > scope-definition > memory.md
+**Summary Authorization Id**: 7e187e451b0530d1ba368458cfcbcbee14c6fb96a7e2ff6ae7b8fa5c0af2836c
+
+---
+
+## Sensor Fired
+**Timestamp**: 2026-12-01T14:04:54Z
+**Event**: SENSOR_FIRED
+**Fire id**: 9d7a0808
+**Sensor ID**: required-sections
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md
+
+---
+
+## Sensor Passed
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_PASSED
+**Fire id**: 9d7a0808
+**Sensor ID**: required-sections
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md
+**Duration ms**: 58
+
+---
+
+## Sensor Fired
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_FIRED
+**Fire id**: bb19d98b
+**Sensor ID**: required-sections
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/intent-backlog.md
+
+---
+
+## Sensor Passed
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_PASSED
+**Fire id**: bb19d98b
+**Sensor ID**: required-sections
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/intent-backlog.md
+**Duration ms**: 54
+
+---
+
+## Sensor Fired
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_FIRED
+**Fire id**: 389aa861
+**Sensor ID**: required-sections
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+
+---
+
+## Sensor Passed
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_PASSED
+**Fire id**: 389aa861
+**Sensor ID**: required-sections
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+**Duration ms**: 57
+
+---
+
+## Sensor Fired
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_FIRED
+**Fire id**: 778f4aac
+**Sensor ID**: upstream-coverage
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md
+
+---
+
+## Sensor Passed
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_PASSED
+**Fire id**: 778f4aac
+**Sensor ID**: upstream-coverage
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md
+**Duration ms**: 53
+
+---
+
+## Change Accepted
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: CHANGE_ACCEPTED
+**Stage**: scope-definition
+**Checkpoint**: summary-confirmation
+**Changed**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+**Recorded**: cdd57f6b5380247ee3548ae099ddde5efa14177580579cb90a88262f962f2172
+**Current**: 1e0a4365ebd2bb03aa1cabcbe1e138925ca3a15f34338a217ab35b6c33051daf
+**Details**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md changed after you confirmed its summary; carrying on with it as it is now.
+
+---
+
+## Sensor Fired
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_FIRED
+**Fire id**: ae918a73
+**Sensor ID**: required-sections
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md
+
+---
+
+## Sensor Passed
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_PASSED
+**Fire id**: ae918a73
+**Sensor ID**: required-sections
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md
+**Duration ms**: 56
+
+---
+
+## Sensor Fired
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_FIRED
+**Fire id**: c04c3f6c
+**Sensor ID**: required-sections
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/intent-backlog.md
+
+---
+
+## Sensor Passed
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_PASSED
+**Fire id**: c04c3f6c
+**Sensor ID**: required-sections
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/intent-backlog.md
+**Duration ms**: 55
+
+---
+
+## Sensor Fired
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_FIRED
+**Fire id**: fff521f7
+**Sensor ID**: required-sections
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+
+---
+
+## Sensor Passed
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_PASSED
+**Fire id**: fff521f7
+**Sensor ID**: required-sections
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+**Duration ms**: 57
+
+---
+
+## Sensor Fired
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_FIRED
+**Fire id**: c9e8a27b
+**Sensor ID**: upstream-coverage
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md
+
+---
+
+## Sensor Passed
+**Timestamp**: 2026-12-01T14:04:55Z
+**Event**: SENSOR_PASSED
+**Fire id**: c9e8a27b
+**Sensor ID**: upstream-coverage
+**Stage slug**: scope-definition
+**Output path**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md
+**Duration ms**: 54
+
+---
+
+## Stage Awaiting Approval
+**Timestamp**: 2026-12-01T14:04:56Z
+**Event**: STAGE_AWAITING_APPROVAL
+**Stage**: scope-definition
+**Details**: Re-entering gate after revision
+**Next Stage**: rough-mockups
+**Brief Digest**: none
+**Sensor State**: required-sections@aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md=passed; required-sections@aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/intent-backlog.md=passed; required-sections@aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md=passed; upstream-coverage@aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-document.md=passed
+**Open Decisions**: 0
+**Question Id**: 178dfc18
+**Question Type**: gate
+**Question Chat**: 24ce5869-487c-454e-bbd2-f2ed4485e9b9
+**Question Shows**: sha256:f9f72e90f18b6e4af2180679e44a306f5095ed0c48e3a6faa3c160addd1965db
+
+---
+
+## Subagent Completed
+**Timestamp**: 2026-12-01T14:05:20Z
+**Event**: SUBAGENT_COMPLETED
+**Agent Type**: unknown
+**Agent ID**: a83a90fae5fa43116
+**Message**: Approve
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-01T14:07:58Z
+**Event**: HUMAN_TURN
+**Session**: 24ce5869-487c-454e-bbd2-f2ed4485e9b9
+**Origin**: person
+**Source**: typed
+**Message Id**: 76670747
+**Open Questions**: 178dfc18
+**Questions Digest**: {"file":"aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md","entries":{"Q1":"886e07be091aad56","Q2":"8ef01c104057831e","Q3":"79539aeb1757a04a","Q4":"eb10d530b94ac4ab","Q5":"0d3642da5de6ee54","Q6":"d1637ce38e2ab66b","Q7":"7b2b01dc33f2fb26","Consolidated Summary Confirmation":"afae546668e25e5a"}}
+
+---
+
+## Gate Approved
+**Timestamp**: 2026-12-01T14:08:03Z
+**Event**: GATE_APPROVED
+**Stage**: scope-definition
+**User Input**: Approve
+**Person Reply**: Approve
+**Message Id**: 76670747
+**Brief Digest**: none
+**Git Name**: Nazarii
+
+---
+
+## Stage Completion
+**Timestamp**: 2026-12-01T14:08:03Z
+**Event**: STAGE_COMPLETED
+**Stage**: scope-definition
+**Validation Basis**: {"graphContract":"sha256:f507bca6811bab5a3fbe73663d1debe5d0de707829c0a8a0d3c77b97f91a29c7","inputs":[{"artifact":"constraint-register","contentHash":"sha256:ded650df4e2230476b60b8c1d668674a2f017a08786793bc9b6fc971477328fb","instanceCount":1,"presentCount":1,"producer":"feasibility","required":false,"structureHash":"sha256:04b824fba9d10c065f3ed4487fec4e9ab96deb5c977e5b54de64b37539f6329c"},{"artifact":"feasibility-assessment","contentHash":"sha256:947620b044e2fc1210fb33f600f23c70dbc07129c0d0f4b679bff31e9d8dd841","instanceCount":1,"presentCount":1,"producer":"feasibility","required":false,"structureHash":"sha256:f4f97fe0144e68901d8c9bfb7a24417d42dd7ce5f58988a147449433cfbce151"},{"artifact":"intent-statement","contentHash":"sha256:00cdf872054ab53bce1221a6013ed628d0da63c7a84674520a7fd9b3d9776ff3","instanceCount":1,"presentCount":1,"producer":"intent-capture","required":true,"structureHash":"sha256:e59688c498046a9331edb33f91f0f26c8fe021b8bf6335c1887a9f9a6c433d87"}],"outputs":[{"artifact":"intent-backlog","contentHash":"sha256:68201eaf97ddbbd24ae4a0f5d826aa7aca71109af4dea9d0337bb04d1410e4ee","instanceCount":1,"presentCount":1,"producer":"scope-definition","required":true,"structureHash":"sha256:9c8f6210ac9766bac2ec314e2487c9bad42c52fa28dff6d8c55535e0e1dd4f56"},{"artifact":"scope-definition-questions","contentHash":"sha256:f7ecad7fe2b0502b853c22141af82ae48f40acf686b57aec58167d0cd62166ce","instanceCount":1,"presentCount":1,"producer":"scope-definition","required":true,"structureHash":"sha256:d83d474c6165e0de58d8eb602093df8270c76bdb7ca01c57c0e86d8419b07b3c"},{"artifact":"scope-document","contentHash":"sha256:7f0f2bc30ec9814c64034c8f5c5440648f38fc28f5ff48c4d55b42268cc411be","instanceCount":1,"presentCount":1,"producer":"scope-definition","required":true,"structureHash":"sha256:e90b66a8233bf63b0c38eb5d83ddd2f7c5fb7026c68bbbfa29b14f8ca729ca3a"}],"projectType":"greenfield","schema":3}
+**Details**: Stage Scope Definition approved by gate
+**Tokens In**: 104
+**Tokens Out**: 50043
+**Cache Read**: 14644910
+**Cache Write**: 486884
+**Cost USD**: 9.42
+**By Model**: sonnet-5-5=1.89; opus-5=7.53; <synthetic>=null
+**By Agent**: main=9.42
+**Tokens By Model**: sonnet-5-5=32/12.9k/4.8M/320.5k; opus-5=72/37.1k/9.9M/166.4k
+**Tokens By Agent**: main=104/50k/14.6M/486.9k
+
+---
+
+## Stage Start
+**Timestamp**: 2026-12-01T14:08:03Z
+**Event**: STAGE_STARTED
+**Stage**: rough-mockups
+**Agent**: aidlc-design-agent
+**Answer Mode**: guide (reused from intent-capture)
+
+---
