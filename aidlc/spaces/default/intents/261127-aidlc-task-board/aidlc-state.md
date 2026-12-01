@@ -65,7 +65,7 @@
 - [x] intent-capture — EXECUTE
 - [ ] market-research — SKIP
 - [x] feasibility — EXECUTE
-- [-] scope-definition — EXECUTE
+- [?] scope-definition — EXECUTE
 - [ ] team-formation — SKIP
 - [ ] rough-mockups — EXECUTE
 - [ ] approval-handoff — SKIP
@@ -104,7 +104,7 @@
 - **Current Stage**: scope-definition
 - **Next Stage**: rough-mockups
 - **Status**: Running
-- **Last Updated**: 2026-11-27T19:02:15Z
+- **Last Updated**: 2026-12-01T10:40:19Z
 
 ## Session Resume Point
 - **Last Completed Stage**: feasibility
