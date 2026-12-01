@@ -2948,3 +2948,248 @@
 **Question Shows**: sha256:32c1afc02bb77880f53c38e69bce41049416bb5c03795863c79434fa75c56ede
 
 ---
+
+## Human Turn
+**Timestamp**: 2026-11-27T19:13:47Z
+**Event**: HUMAN_TURN
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Origin**: person
+**Source**: typed
+**Message Id**: 95a3b08a
+**Open Questions**: fbb948b9
+**Questions Digest**: {"file":"aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md","entries":{"Q1":"886e07be091aad56","Q2":"8ef01c104057831e","Q3":"79539aeb1757a04a","Q4":"eb10d530b94ac4ab","Q5":"0d3642da5de6ee54","Q6":"d1637ce38e2ab66b"}}
+
+---
+
+## Question Answered
+**Timestamp**: 2026-11-27T19:13:50Z
+**Event**: QUESTION_ANSWERED
+**Stage**: scope-definition
+**Details**: Q1: 1, 2, 3, 4, 5; Q2: 1, 2
+**Person Reply**: Q1: 1,2,3,4,5; Q2: 1,2
+**Message Id**: 95a3b08a
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-11-27T19:13:51Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+**Context**: ideation > scope-definition > scope-definition-questions.md
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-11-27T19:13:52Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+**Context**: ideation > scope-definition > scope-definition-questions.md
+
+---
+
+## Decision Recorded
+**Timestamp**: 2026-11-27T19:13:53Z
+**Event**: DECISION_RECORDED
+**Stage**: scope-definition
+**Decision**: Q3, Q4, Q5, Q6
+**Options**: |Q3: A,B,C,D|Q4: A,B,C|Q5: A,B,C,D|Q6: A,B,C
+**Question Id**: 29740630
+**Question Type**: stage-question
+**Question Chat**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Question Shows**: sha256:1340d1b9bdc0b41d254fd9aeac707d31e098e9295c8ede96eedf845b8d887595
+
+---
+
+## Human Turn
+**Timestamp**: 2026-11-27T19:25:43Z
+**Event**: HUMAN_TURN
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Origin**: person
+**Source**: picker
+**Picked**: ["B","A","A","A"]
+**Message Id**: 81c9cffe
+**Open Questions**: fbb948b9, 29740630
+**Questions Digest**: {"file":"aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md","entries":{"Q1":"886e07be091aad56","Q2":"8ef01c104057831e","Q3":"79539aeb1757a04a","Q4":"eb10d530b94ac4ab","Q5":"0d3642da5de6ee54","Q6":"d1637ce38e2ab66b"}}
+
+---
+
+## Question Replied
+**Timestamp**: 2026-11-27T19:25:44Z
+**Event**: QUESTION_REPLIED
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Question**: [Product owner] Q3. Де борд бере список фаз і етапів AI-DLC?
+**Reply**: B
+**Options**: ["A","B","C","D"]
+
+---
+
+## Question Replied
+**Timestamp**: 2026-11-27T19:25:44Z
+**Event**: QUESTION_REPLIED
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Question**: [Product owner] Q4. Ланцюжок залежностей: спершу роботи та етапи, потім units of work, потім статус погодження. Чи він слушний?
+**Reply**: A
+**Options**: ["A","B","C"]
+
+---
+
+## Question Replied
+**Timestamp**: 2026-11-27T19:25:44Z
+**Event**: QUESTION_REPLIED
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Question**: [Product owner] Q5. В якому порядку будувати можливості?
+**Reply**: A
+**Options**: ["A","B","C","D"]
+
+---
+
+## Question Replied
+**Timestamp**: 2026-11-27T19:25:44Z
+**Event**: QUESTION_REPLIED
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Question**: [Delivery] Q6. Чи прив'язана якась можливість до фіксованої дати? (на етапі здійсненності дедлайну не зафіксовано)
+**Reply**: A
+**Options**: ["A","B","C"]
+
+---
+
+## Question Answered
+**Timestamp**: 2026-11-27T19:25:48Z
+**Event**: QUESTION_ANSWERED
+**Stage**: scope-definition
+**Details**: Q3: B; Q4: A; Q5: A; Q6: A
+**Person Reply**: B\nA\nA\nA
+**Message Id**: 81c9cffe
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-11-27T19:25:49Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+**Context**: ideation > scope-definition > scope-definition-questions.md
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-11-27T19:25:50Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+**Context**: ideation > scope-definition > scope-definition-questions.md
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-11-27T19:25:52Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+**Context**: ideation > scope-definition > scope-definition-questions.md
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-11-27T19:25:54Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+**Context**: ideation > scope-definition > scope-definition-questions.md
+
+---
+
+## Decision Recorded
+**Timestamp**: 2026-11-27T19:25:55Z
+**Event**: DECISION_RECORDED
+**Stage**: scope-definition
+**Decision**: Q7
+**Options**: |Q7: A,B,C
+**Question Id**: d74dd033
+**Question Type**: stage-question
+**Question Chat**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Question Shows**: sha256:a68c6458c47b8a37df08d9a816e4d74120c5b90a20b332ac06d91be1f50a70e0
+
+---
+
+## Human Turn
+**Timestamp**: 2026-11-27T19:26:57Z
+**Event**: HUMAN_TURN
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Origin**: person
+**Source**: picker
+**Picked**: ["A"]
+**Message Id**: 9fb2d92d
+**Open Questions**: fbb948b9, 29740630, d74dd033
+**Questions Digest**: {"file":"aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md","entries":{"Q1":"886e07be091aad56","Q2":"8ef01c104057831e","Q3":"79539aeb1757a04a","Q4":"eb10d530b94ac4ab","Q5":"0d3642da5de6ee54","Q6":"d1637ce38e2ab66b","Q7":"36c6adb925dd6393"}}
+
+---
+
+## Question Replied
+**Timestamp**: 2026-11-27T19:26:57Z
+**Event**: QUESTION_REPLIED
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Question**: [Product owner] Q7. У Q3 ви обрали, що кожна робота обирає план AI-DLC і план визначає її етапи, але ця можливість не входила до Q1 чи Q2. Що діє у першій версії?
+**Reply**: A
+**Options**: ["A","B","C"]
+
+---
+
+## Question Answered
+**Timestamp**: 2026-11-27T19:27:00Z
+**Event**: QUESTION_ANSWERED
+**Stage**: scope-definition
+**Details**: Q7: A
+**Person Reply**: A
+**Message Id**: 9fb2d92d
+
+---
+
+## Artifact Updated
+**Timestamp**: 2026-11-27T19:27:04Z
+**Event**: ARTIFACT_UPDATED
+**Tool**: Edit
+**File**: <project-dir>/aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+**Context**: ideation > scope-definition > scope-definition-questions.md
+
+---
+
+## Decision Recorded
+**Timestamp**: 2026-11-27T19:27:05Z
+**Event**: DECISION_RECORDED
+**Stage**: scope-definition
+**Decision**: Does this all look correct before I generate the artifact?
+**Options**: Looks correct,Request changes
+**Checkpoint**: Consolidated Summary Confirmation
+**Questions File**: aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md
+**Question Id**: 76ca2fa5
+**Question Type**: summary-confirmation
+**Question Chat**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Question Shows**: sha256:add12313f519d8f816e5f172792735cc79e22ca5f7b3d3a57286be4345787701
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-01T00:08:51Z
+**Event**: HUMAN_TURN
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Origin**: person
+**Source**: typed
+**Message Id**: 9000b697
+**Open Questions**: fbb948b9, 29740630, d74dd033, 76ca2fa5
+**Questions Digest**: {"file":"aidlc/spaces/default/intents/261127-aidlc-task-board/ideation/scope-definition/scope-definition-questions.md","entries":{"Q1":"886e07be091aad56","Q2":"8ef01c104057831e","Q3":"79539aeb1757a04a","Q4":"eb10d530b94ac4ab","Q5":"0d3642da5de6ee54","Q6":"d1637ce38e2ab66b","Q7":"36c6adb925dd6393","Consolidated Summary Confirmation":"afae546668e25e5a"}}
+
+---
+
+## Host Turn
+**Timestamp**: 2026-12-01T10:23:41Z
+**Event**: HOST_TURN
+**Session**: a6beecb7-9185-4a63-94d9-7044b0dd6386
+**Origin**: host
+**Reason**: auto_continuation
+**Source**: record
+**Message Id**: 9000b697
+
+---

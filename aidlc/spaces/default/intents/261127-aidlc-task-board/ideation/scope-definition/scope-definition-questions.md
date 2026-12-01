@@ -13,7 +13,7 @@ Which capabilities must the first version have to deliver value? (It is read-onl
 
 X. Other (please specify)
 
-[Answer]:
+[Answer]: A, B, C, D, E
 
 ## Q2. [Product owner] Nice-to-have capabilities for a later version (select all that apply)
 
@@ -27,7 +27,7 @@ Which capabilities are wanted but can wait?
 
 X. Other (please specify)
 
-[Answer]:
+[Answer]: A, B
 
 ## Q3. [Product owner] How the board knows the AI-DLC stages
 
@@ -40,7 +40,7 @@ The board has to show phases and stages. Where does that list come from?
 
 X. Other (please specify)
 
-[Answer]:
+[Answer]: B
 
 ## Q4. [Product owner] Dependencies between capabilities
 
@@ -52,7 +52,7 @@ The product agent sees this chain: pieces of work and stages come first, units o
 
 X. Other (please specify)
 
-[Answer]:
+[Answer]: A
 
 ## Q5. [Product owner] Sequencing preference
 
@@ -65,7 +65,7 @@ In what order should the capabilities be built?
 
 X. Other (please specify)
 
-[Answer]:
+[Answer]: A
 
 ## Q6. [Delivery] Hard deadlines tied to capabilities
 
@@ -76,5 +76,26 @@ Is any capability tied to a fixed date? (The feasibility stage recorded no fixed
 - C. Not yet defined
 
 X. Other (please specify)
+
+[Answer]: A
+
+## Q7. [Product owner] Plans per piece of work versus the must-have list (follow-up to Q3 and Q2)
+
+In Q3 you chose that each piece of work picks an AI-DLC plan (such as mvp or feature) and the plan decides its stages. But "different AI-DLC plans showing different sets of stages" was not among the capabilities you picked in Q1 or Q2. Which holds for the first version?
+
+- A. Plans are in the first version: each piece of work picks a plan that decides its stages (this adds a must-have)
+- B. Plans come later: the first version uses one fixed list of AI-DLC phases and stages
+- C. Not yet defined
+
+X. Other (please specify)
+
+[Answer]: A
+
+## Consolidated Summary Confirmation
+
+Does this all look correct before I generate the artifact?
+
+- Looks correct
+- Request changes
 
 [Answer]:
